@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "date": "2026-12-02",
+    "video_id": "pFWimbfhBic",
+    "title": "엔비디아 독점 균열과 반도체 새로운 기회",
+    "link": "https://lampgenie.co.kr/nvidia-monopoly-semiconductor-opportunities/",
+    "summary_lines": [
+      "AI 반도체 시장을 지배하던 엔비디아의 독점 체제에 빅테크들의 자체 칩 개발이라는 새로운 바람이 불고 있습니다.",
+      "빅테크의 맞춤형 반도체 다변화 움직임은 고성능 메모리(HBM)를 공급하는 삼성전자와 SK하이닉스에게 커다란 기회로 작용합니다.",
+      "단순 단일 공급망을 넘어 맞춤형 메모리 생태계로 확장되는 반도체 시장의 주도권 변화를 주목해야 합니다."
+    ],
+    "has_image": true
+  }
+]
