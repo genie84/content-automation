@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "date": "2026-12-03",
+    "video_id": "dZfBgpqGvM4",
+    "title": "증시 반등 후 찾아온 조정, 외국인 수급과 5500선 향방은?",
+    "link": "https://lampgenie.co.kr/stock-market-rebound-foreign-investment/",
+    "summary_lines": [
+      "최근 증시가 단기 반등 후 자연스러운 조정 국면에 접어들면서 향후 방향성에 대한 관심이 높아지고 있어요.",
+      "외국인 수급 변화와 함께 주요 지수대인 5,500선 부근에서의 지지 여부가 핵심 관전 포인트로 떠올랐습니다.",
+      "단기적인 지수 흔들림에 조급해하기보다 외국인 자금 흐름과 실적 모멘텀을 차분히 관망하는 태도가 필요해요."
+    ],
+    "has_image": true
+  },
+  {
+    "date": "2026-12-03",
+    "video_id": "EOhSWUSj0Mo",
+    "title": "내년 예산안 825조 확정과 전기차 부품 세액공제 이슈",
+    "link": "https://lampgenie.co.kr/budget-plan-electric-vehicle-tax-credit/",
+    "summary_lines": [
+      "내년 예산안이 825조 원 규모로 통과되며 미래대응기금 조성 등 대규모 재정 운용이 확정되었습니다.",
+      "전기차 부품 세액공제가 확대됨에 따라 해외 브랜드와의 가격 경쟁에서 국내 차종의 경쟁력이 높아질 기대가 생겼습니다.",
+      "대규모 예산 지출의 효율적인 집행과 전기차 캐즘 극복이라는 과제를 동시에 풀어가는 것이 핵심 포인트입니다."
+    ],
+    "has_image": true
+  },
+  {
+    "date": "2026-12-03",
+    "video_id": "CFF9fAGTS5Q",
+    "title": "반도체 2차 랠리 전망, 주가가 먼저 움직이는 이유",
+    "link": "https://lampgenie.co.kr/semiconductor-second-rally-outlook/",
+    "summary_lines": [
+      "기업 실적 악화 뉴스 속에서도 주가가 먼저 반등하는 선반영 메커니즘을 다룹니다.",
+      "AI 메모리 수요와 범용 반도체 재고 정상화가 반도체 2차 랠리의 주요 원동력으로 꼽힙니다.",
+      "글로벌 고금리와 거시경제 소비 침체 등 랠리 진입 전 살펴봐야 할 리스크를 체크합니다."
+    ],
+    "has_image": true
+  }
+]
