@@ -1,0 +1,51 @@
+{
+  "title": "TODAY ISSUE 1205_1",
+  "summary_lines": [
+    "주식",
+    "부동산",
+    "생활경제",
+    "경제상식"
+  ],
+  "table_rows": [],
+  "segments": [
+    {
+      "html": "<p>안녕하세요, 서현이 아빠입니다 🙌 오늘(12월 05일) 지니가 정리한 분야별 경제 이슈들을 모아봤어요.</p><p>서현이 아빠의 본체 LAMPGENIE.CO.KR 사이트에서 세부내용 확인해주세요.</p>",
+      "has_image": false
+    },
+    {
+      "html": "<h2>주식</h2><p>오픈AI의 11월 연환산 매출이 500억 달러에 그치며 내부 목표치를 20% 하회했다는 보도가 나오면서 AI 수익화에 대한 우려가 확산되었습니다.</p><p>이 영향으로 코스피가 5.01%, 코스닥이 5.92% 급락하며 양대 시장에 매도 사이드카가 발동하고 삼성전자와 SK하이닉스 등 주력 반도체주가 6%대 폭락했습니다.</p><p>현금 소모액 증가와 데이터센터 투자 축소 가능성이 대두된 만큼, 향후 반도체 공급망과 증시 변동성에 주의가 필요합니다.</p><p><a href=\"https://lampgenie.co.kr/openai-revenue-miss-kospi-crash/\">자세히 보기 👉</a></p><p>https://lampgenie.co.kr/openai-revenue-miss-kospi-crash/</p>",
+      "has_image": true
+    },
+    {
+      "html": "<p>· · ·</p>",
+      "has_image": false
+    },
+    {
+      "html": "<h2>부동산</h2><p>국토교통부가 2023년부터 2026년 상반기까지 신고된 아파트 거래 중 미등기 의심 거래 1,518건을 대상으로 전수조사에 착수했습니다.</p><p>경기도 444건, 서울 151건 등 수도권 거래가 703건으로 절반에 달하며, 신고 후 10개월 넘게 등기를 미룬 27억 원대 사례도 포착됐습니다.</p><p>위법 적발 시 허위 신고 최대 3,000만 원, 등기 지연 시 취득세의 최대 5배 이하 과태료 등 엄정 처분이 내려질 예정입니다.</p><p><a href=\"https://lampgenie.co.kr/apartment-unregistered-transaction-investigation/\">더 궁금하시면 여기 👉</a></p><p>https://lampgenie.co.kr/apartment-unregistered-transaction-investigation/</p>",
+      "has_image": true
+    },
+    {
+      "html": "<p>· · ·</p>",
+      "has_image": false
+    },
+    {
+      "html": "<h2>생활경제</h2><p>2026년 11월 가공식품 물가 상승률이 3.2%를 기록하며 1년 만에 최고치를 나타냈습니다.</p><p>빙그레가 출고가를 최대 9.7% 인상한 데 이어 동아오츠카도 내년 1월 음료 가격을 평균 5.2% 올려 장바구니 부담이 커지고 있습니다.</p><p>유청단백(+150%), 커피 추출액(+32%) 등 원부자재 가격 급등이 유제품 및 음료 인상의 주요 원인으로 분석됩니다.</p><p><a href=\"https://lampgenie.co.kr/processed-food-price-hike-2026/\">관련 내용은 이 글에서 👉</a></p><p>https://lampgenie.co.kr/processed-food-price-hike-2026/</p>",
+      "has_image": true
+    },
+    {
+      "html": "<p>· · ·</p>",
+      "has_image": false
+    },
+    {
+      "html": "<h2>경제상식</h2><p>한국은행 분석 결과, 원화 가치가 10% 상승하면 가구당 연평균 16만 5,000원의 생활비 절감 효과가 나타나는 것으로 추정됐어요.</p><p>소득 하위 20%의 소득 대비 생활비 절감률(0.78%)이 상위 20%(0.24%)의 약 3.25배에 달해 경제적 양극화 완화에 긍정적입니다.</p><p>내수기업은 원화 10% 절상 시 매출증가율 7.4%p, 투자율 3.3%p 상승 등 훈풍을 얻지만 수출기업은 원화 환산 가격 하락으로 채산성 부담을 받습니다.</p><p><a href=\"https://lampgenie.co.kr/won-appreciation-economic-impact-analysis/\">이어서 읽어보시려면 👉</a></p><p>https://lampgenie.co.kr/won-appreciation-economic-impact-analysis/</p>",
+      "has_image": true
+    },
+    {
+      "html": "<p>오늘도 읽어주셔서 감사합니다 😊.</p>",
+      "has_image": false
+    }
+  ],
+  "topic": "카테고리 모음(콘텐츠 B)",
+  "category_label": "모음",
+  "has_image": false
+}
