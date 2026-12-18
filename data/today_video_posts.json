@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "date": "2026-12-18",
+    "video_id": "PZ7JKz2tLKY",
+    "title": "마이크론 호실적에도 주가 급락? 반도체 엇갈린 시선",
+    "link": "https://lampgenie.co.kr/micron-earnings-semiconductor-stock-divergence/",
+    "summary_lines": [
+      "마이크론 실적 발표가 시장 기대치를 웃돌았음에도 불구하고 주가는 오히려 하락하는 기현상이 발생했습니다.",
+      "엔비디아 등 AI 칩 선도 기업은 강세를 이어간 반면, 메모리 반도체 기업은 피크아웃 우려와 수임 경쟁 부담을 동시에 받고 있습니다.",
+      "AI 반도체 시장 내부에서도 HBM 주도권과 레거시 메모리 수요 회복 속도에 따라 차별화 장세가 더욱 깊어질 전망입니다."
+    ],
+    "has_image": true
+  },
+  {
+    "date": "2026-12-18",
+    "video_id": "9zd2xnmsvyg",
+    "title": "삼성전자 반도체 181조 투자와 미중 무역 셈법",
+    "link": "https://lampgenie.co.kr/samsung-electronics-semiconductor-us-investment/",
+    "summary_lines": [
+      "미국과 중국이 무역 휴전 연장을 다지면서도 미국은 중국산 자동차 및 커넥티드카 판매 금지 규제를 강화하고 있습니다.",
+      "삼성전자는 기술 패권 경쟁 속에서 미국 반도체 팹에 181조 원 규모의 대대적인 투자를 결정하며 승부수를 던졌습니다.",
+      "글로벌 공급망 재편과 현지 건설 비용 증가 등 불확실성 속에서 주도권을 잡기 위한 치열한 셈법이 이어지고 있습니다."
+    ],
+    "has_image": true
+  },
+  {
+    "date": "2026-12-18",
+    "video_id": "1pxd_MtOZcI",
+    "title": "마이크론 급락에도 AI 반도체가 흔들리지 않는 이유",
+    "link": "https://lampgenie.co.kr/micron-stock-drop-ai-semiconductor-outlook/",
+    "summary_lines": [
+      "마이크론 주가 급락으로 반도체 시장 전반에 불안감이 커졌지만, 이는 단기 차익 실현 및 심리적 변동성에 가깝습니다.",
+      "AI 데이터센터 확충과 HBM(고대역폭 메모리) 수요는 여전히 견조하며, 반도체 시장의 판도가 범용 공급에서 고성능 차별화로 전환되고 있습니다.",
+      "단기 주가 흔들림에 지레 겁먹기보다는 글로벌 빅테크의 설비투자(CapEx) 방향과 메모리 업황의 체질 변화를 주시할 필요가 있습니다."
+    ],
+    "has_image": true
+  }
+]
