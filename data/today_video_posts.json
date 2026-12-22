@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "date": "2026-12-22",
+    "video_id": "D2Pkq7vRVOg",
+    "title": "연말연초 증시 매도 압력 줄어들까",
+    "link": "https://lampgenie.co.kr/year-end-stock-market-rebound-prospects/",
+    "summary_lines": [
+      "연말을 앞두고 시장을 누르던 수급상의 매도 압력이 차츰 완화되는 양상이 나타나고 있어요.",
+      "대주주 양도세 물량 소진과 외국인 수급 전환 여부가 연말연초 증시 반등의 핵심 열쇠입니다.",
+      "급화되는 순환매 장세 속에서 펀더멘털이 견조한 실적주 중심의 분할 접근이 유효한 시점입니다."
+    ],
+    "has_image": true
+  },
+  {
+    "date": "2026-12-22",
+    "video_id": "VFefBjQciWY",
+    "title": "반도체 규제 악재와 배터리 CB 만기 부메랑",
+    "link": "https://lampgenie.co.kr/us-china-semiconductor-controls-battery-cb/",
+    "summary_lines": [
+      "미 의회에서 대중국 반도체 수출통제법이 가결되면서 중국 내 생산 기반을 둔 국내 반도체 기업들의 셈법이 한층 복잡해졌습니다.",
+      "과거 배터리 호황기에 대규모로 발행됐던 소부장 기업들의 전환사채(CB) 조기상환 청구 기한이 도래하며 자금난 우려가 커지고 있어요.",
+      "대외 규제 리스크와 업황 둔화에 따른 유동성 압박을 꼼꼼히 살피며 신중한 투자 전략을 가져가야 할 시점입니다."
+    ],
+    "has_image": true
+  },
+  {
+    "date": "2026-12-22",
+    "video_id": "qT68hBoq49c",
+    "title": "산타랠리 이후 내년 증시 유동성에 주목해야 하는 이유",
+    "link": "https://lampgenie.co.kr/santa-rally-stock-market-liquidity/",
+    "summary_lines": [
+      "연말 산타랠리는 계절성 이벤트에 의한 일시적 상승일 수 있어 연초 수급 공백에 주의해야 합니다.",
+      "산타랠리 이후 내년 증시의 향방을 결정짓는 핵심 동력은 통화정책과 시중 유동성 개선 여부입니다.",
+      "단기 랠리에 휩쓸리기보다 내년 상반기 유동성 수혜가 예상되는 실적주 위주의 포트폴리오 전략이 필요합니다."
+    ],
+    "has_image": true
+  }
+]
